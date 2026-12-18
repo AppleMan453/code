@@ -1,5 +1,5 @@
 //var
-currentnum = 0
+currentnum = -1
 one = document.getElementById("one")
 pad = document.getElementById("pad")
 numpad = ["-","-","-","-","-","-"]
@@ -10,11 +10,12 @@ const numpadstring = () => {
     numpaddisplay = String(numpad).replaceAll(',', '');
 
 }
-const addnumpad = (number) => {
-    if (currentnum === 6) {
-        if (numpad==[5,6,8,7,9,0]) {
-            
-            pad.innerHTML  = "correct"
+const addnumpad = (number) => {        
+    currentnum+=1
+
+    if (currentnum === 5) {
+        if (numpad=[5,6,8,7,9,0]) {
+            pad.innerHTML  = "Januray 7th Right Shoe"
 
         }else {
            while (true) {
@@ -26,7 +27,6 @@ const addnumpad = (number) => {
         numpad[currentnum]=number
         numpadstring()
         pad.innerHTML  = numpaddisplay
-        currentnum+=1
     }
 }
 
