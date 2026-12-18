@@ -13,8 +13,8 @@ const numpadstring = () => {
 const addnumpad = (number) => {
     if (currentnum === 6) {
         if (numpad==[5,6,8,7,9,0]) {
-            numpad = "correct"
-            pad.innerHTML  = numpad
+            
+            pad.innerHTML  = "correct"
 
         }else {
            while (true) {
