@@ -25,7 +25,7 @@ const addnumpad = (number) => {
         }
         
     }else {
-        if (pad.innerHTML  = "January 7th Right Shoe")  {
+        if (pad.innerHTML  === "January 7th Right Shoe")  {
             console.log("stop pressing")
         }else {
             numpad[currentnum]=number
