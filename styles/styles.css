@@ -1,27 +1,27 @@
-#keypad {
-  display: grid;
-  grid-template-columns: auto auto auto ;
-  gap: 5%;
-  size: 10%;
-  width: 100%;
-  margin: 0 auto; 
+#pad {
+  text-align: center;
+  font-size: 520%;
+  color: white;
+  margin: 10px 0 20px 0; /* Shrinks the huge default <p> spacing */
 }
 
-#one, #two, #three, #four, #five, #six, #seven, #eight, #nine, #zero {
-  font-size: 320%;
-  width: 20%;
-  margin: 0 auto; 
-  display: block;
+#keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 70px); /* Fixed, compact button width */
+  gap: 6px;                               /* Tight space between buttons */
+  width: fit-content;                     /* Shrinks container to fit buttons */
+  margin: 0 auto;                         /* Centers the whole keypad */
+}
+
+#keypad button {
+  font-size: 2rem;
+  width: 70px;
+  height: 70px;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
 }
 
 #zero {
   grid-column: 2;
-}
-
-
-
-#pad {
-    text-align: center;
-   font-size: 520%;
-   color: white;
 }
