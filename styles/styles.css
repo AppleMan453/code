@@ -1,10 +1,21 @@
-#one,#two,#three,#four,#five,#six,#seven,#eight,#nine,#zero {
-    height: 10%;
-    width: 10%;
-    font-size: 320%;
-    margin: 0 auto;
-    display: block;
+#keypad {
+  display: grid;
+  grid-template-columns: auto auto auto ;
+  gap: 5%;
+  size: 10%;
+  width: 100%;
+  margin: 0 auto; 
+}
 
+#one, #two, #three, #four, #five, #six, #seven, #eight, #nine, #zero {
+  font-size: 320%;
+  width: 20%;
+  margin: 0 auto; 
+  display: block;
+}
+
+#zero {
+  grid-column: 2;
 }
 
 
