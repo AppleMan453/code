@@ -4,6 +4,7 @@ one = document.getElementById("one")
 pad = document.getElementById("pad")
 numpad = ["-","-","-","-","-","-"]
 numpaddisplay = "------"
+answer = [5,6,8,7,9,0]
 const crash = [];
 
 const numpadstring = () => {
@@ -13,9 +14,9 @@ const numpadstring = () => {
 const addnumpad = (number) => {        
     currentnum+=1
 
-    if (currentnum === 5) {
-        if (numpad=[5,6,8,7,9,0]) {
-            pad.innerHTML  = "Januray 7th Right Shoe"
+    if (currentnum === 6) {
+        if (numpad.join('') == answer.join('')) {
+            pad.innerHTML  = "January 7th Right Shoe"
 
         }else {
            while (true) {
